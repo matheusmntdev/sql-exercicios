@@ -1,0 +1,17 @@
+1. Consulta Simples de Alunos: Liste todos os alunos, exibindo apenas o nome e a serie, ordenados alfabeticamente por nome.
+
+2. Filtro por Idade: Mostre os nomes e idades dos alunos que têm 15 anos ou menos.
+
+3. Consulta de Cursos: Liste todos os cursos e seus respectivos professores, ordenados pelo nome do curso.
+
+4. Matrículas por Aluno: Exiba o nome do aluno e o nome do curso em que ele está matriculado, usando uma junção entre as tabelas Alunos, Cursos e Matriculas.
+
+5. Notas Acima da Média: Liste o nome do aluno, o nome do curso e a nota para todas as matrículas onde a nota é maior ou igual a 7.0.
+
+6. Contagem de Matrículas por Curso: Mostre o nome de cada curso e quantos alunos estão matriculados nele, ordenando pelo número de matrículas em ordem decrescente.
+
+7. Média de Notas por Aluno: Calcule a média das notas de cada aluno (nome) e exiba apenas os alunos com média superior a 7.5.
+
+8. Alunos sem Matrículas: Liste os nomes dos alunos que não estão matriculados em nenhum curso (use LEFT JOIN).
+
+9. Professor com Mais Alunos: Identifique o professor que tem o maior número de alunos matriculados em seus cursos, exibindo o nome do professor e o total de matrículas.
